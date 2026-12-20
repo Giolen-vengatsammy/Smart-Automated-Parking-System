@@ -36,12 +36,11 @@ parking spaces, vehicle distance and barrier status.
 
 ### Complete Setup
 
-![Complete Setup](<img width="5712" height="4284" alt="IMG_5346" src="https://github.com/user-attachments/assets/a934788a-e7ea-4b11-9d8a-2377f5164b8a" />
-)
+![Complete Setup](IMG_5346.JPG) 
 
 ### Circuit Connections
 
-Images are available.
+![Connections](IMG_5349.JPG) 
 
 
 ## System Features
