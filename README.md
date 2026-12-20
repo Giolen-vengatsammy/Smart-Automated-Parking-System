@@ -36,7 +36,7 @@ parking spaces, vehicle distance and barrier status.
 
 ### Complete Hardware Setup
 
-![Complete Setup](<img width="5712" height="4284" alt="set up 1" src="https://github.com/user-attachments/assets/0bdf9e53-cc65-4f8f-97ec-14a80f6061cf" />
+![Complete Setup](<img width="5712" height="4284" alt="set up 1" src="https://github.com/user-attachments/assets/cfc4ab5c-03aa-4120-94b4-900f451a186a" />
 )
 
 ### Circuit Connections
