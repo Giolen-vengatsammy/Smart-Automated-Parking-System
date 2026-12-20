@@ -41,6 +41,9 @@ parking spaces, vehicle distance and barrier status.
 ### Circuit Connections
 
 ![Connections](IMG_5349.JPG) 
+![Connections](IMG_5348.JPG) 
+
+
 
 
 ## System Features
