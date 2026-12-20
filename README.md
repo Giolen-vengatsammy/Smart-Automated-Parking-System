@@ -41,8 +41,7 @@ parking spaces, vehicle distance and barrier status.
 
 ### Circuit Connections
 
-![Circuit Connections](<img width="4284" height="5712" alt="Circuit Connection 1" src="https://github.com/user-attachments/assets/08d9a5a0-b85a-48de-8e75-e03a0da238b2" />
-)
+Images are available.
 
 
 ## System Features
